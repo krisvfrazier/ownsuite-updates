@@ -1,0 +1,11 @@
+version: 1.0.1
+files:
+  - url: GanttOWN-1.0.1.dmg
+    sha512: JLvIpYjdY3xRA7+3m7fNOREl7005FRRP0QaWLtJ5VifuRqwScg5HFszzFeIdRklE8bdpWEvn+0JWB55hiqQ3KQ==
+    size: 104982645
+  - url: GanttOWN-1.0.1-arm64.dmg
+    sha512: kSm336JSy9ZmGPL/fLOkZGnL1SOj08UeVPn+S7AMK/6cvF7hnzd/UfizSpkRJuHgJp/0igy7hSLTMwD6n7v1NA==
+    size: 97353407
+path: GanttOWN-1.0.1.dmg
+sha512: JLvIpYjdY3xRA7+3m7fNOREl7005FRRP0QaWLtJ5VifuRqwScg5HFszzFeIdRklE8bdpWEvn+0JWB55hiqQ3KQ==
+releaseDate: '2026-06-07T04:32:26.741Z'
